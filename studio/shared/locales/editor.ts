@@ -1,0 +1,165 @@
+import type { Entries } from '../i18n.ts';
+
+// Editor: top bar, checks, export (src/Editor.tsx) and canvas (src/Stage.tsx).
+export default {
+  // Checks and export result
+  'No issues: ready for final export.': ['Nessun problema: pronto per l’export finale.', 'Sin problemas: listo para la exportación final.'],
+  'Blocks': ['Blocca', 'Bloquea'],
+  'Warning': ['Avviso', 'Aviso'],
+  'I checked: it’s fine. The warning won’t come back for this element in this language.': [
+    'Ho controllato: va bene così. L’avviso non torna per questo elemento in questa lingua.',
+    'Lo revisé: está bien así. El aviso no volverá para este elemento en este idioma.',
+  ],
+  'It’s fine': ['Va bene così', 'Está bien así'],
+  'Export canceled: the images produced don’t have the expected size.': [
+    'Export annullato: le immagini prodotte non hanno le dimensioni attese.',
+    'Exportación cancelada: las imágenes generadas no tienen el tamaño esperado.',
+  ],
+  'Final export blocked: {n} issue to fix.': ['Export finale bloccato: {n} problema da risolvere.', 'Exportación final bloqueada: {n} problema por resolver.'],
+  'Final export blocked: {n} issues to fix.': ['Export finale bloccato: {n} problemi da risolvere.', 'Exportación final bloqueada: {n} problemas por resolver.'],
+  'Final export complete: {n} PNGs in {langs} language.': ['Export finale completato: {n} PNG in {langs} lingua.', 'Exportación final completada: {n} PNG en {langs} idioma.'],
+  'Final export complete: {n} PNGs in {langs} languages.': ['Export finale completato: {n} PNG in {langs} lingue.', 'Exportación final completada: {n} PNG en {langs} idiomas.'],
+  'Draft exported ({n} PNGs in {langs} language).': ['Bozza esportata ({n} PNG in {langs} lingua).', 'Borrador exportado ({n} PNG en {langs} idioma).'],
+  'Draft exported ({n} PNGs in {langs} languages).': ['Bozza esportata ({n} PNG in {langs} lingue).', 'Borrador exportado ({n} PNG en {langs} idiomas).'],
+  'No blocking issues.': ['Nessun problema bloccante.', 'Ningún problema bloqueante.'],
+  '1 issue still blocks the final export.': ['Resta 1 problema che blocca l’export finale.', 'Queda 1 problema que bloquea la exportación final.'],
+  '{n} issues still block the final export.': ['Restano {n} problemi che bloccano l’export finale.', 'Quedan {n} problemas que bloquean la exportación final.'],
+
+  // Quick notices
+  'Capture {code}/{scene} updated': ['Cattura {code}/{scene} aggiornata', 'Captura {code}/{scene} actualizada'],
+  'Capture {code}/{scene} taken from {device}. Make sure the simulator was in the right language.': [
+    'Cattura {code}/{scene} presa da {device}. Verifica che il simulatore fosse nella lingua giusta.',
+    'Captura {code}/{scene} tomada de {device}. Verifica que el simulador estuviera en el idioma correcto.',
+  ],
+  'Already in the last image: add one to repeat on the right': [
+    'È già nell’ultima immagine: aggiungine una per ripetere a destra',
+    'Ya está en la última imagen: agrega una para repetir a la derecha',
+  ],
+  'Repeated in the image on the right': ['Ripetuto nell’immagine a destra', 'Repetido en la imagen de la derecha'],
+  '{n} elements repeated in the image on the right': ['{n} elementi ripetuti nell’immagine a destra', '{n} elementos repetidos en la imagen de la derecha'],
+  'Copied': ['Copiato', 'Copiado'],
+  '{n} elements copied': ['{n} elementi copiati', '{n} elementos copiados'],
+  'Uploaded images don’t carry over between projects: add them again': [
+    'Le immagini caricate non passano da un progetto all’altro: aggiungile di nuovo',
+    'Las imágenes subidas no pasan de un proyecto a otro: agrégalas de nuevo',
+  ],
+  'You need a capture first: add a phone or open “Captures”': [
+    'Serve prima una cattura: aggiungi un telefono o apri «Catture»',
+    'Primero necesitas una captura: agrega un teléfono o abre «Capturas»',
+  ],
+  'The background must be an image': ['Lo sfondo deve essere un’immagine', 'El fondo debe ser una imagen'],
+  'Background image removed. ⌘Z brings it back.': ['Immagine di sfondo tolta. ⌘Z la rimette.', 'Imagen de fondo quitada. ⌘Z la restaura.'],
+  'Captures must be PNG': ['Le catture devono essere PNG', 'Las capturas deben ser PNG'],
+  'No exports yet': ['Nessun export ancora presente', 'Aún no hay exportaciones'],
+
+  // Names and texts of new elements
+  'Title': ['Titolo', 'Título'],
+  'New title': ['Nuovo titolo', 'Nuevo título'],
+  'Piece {anchor}': ['Pezzo {anchor}', 'Pieza {anchor}'],
+  'Piece': ['Pezzo', 'Pieza'],
+
+  // Top bar
+  'All projects': ['Tutti i progetti', 'Todos los proyectos'],
+  'Export format': ['Formato di export', 'Formato de exportación'],
+  'Connected to the local service: agent changes appear right away': [
+    'Collegato al servizio locale: le modifiche dell’agente compaiono subito',
+    'Conectado al servicio local: los cambios del agente aparecen al instante',
+  ],
+  'Local service unreachable': ['Servizio locale non raggiungibile', 'Servicio local no disponible'],
+  'Saving…': ['Salvo…', 'Guardando…'],
+  'Saved': ['Salvato', 'Guardado'],
+  'Offline': ['Scollegato', 'Desconectado'],
+  'Text': ['Testo', 'Texto'],
+  'Phone': ['Telefono', 'Teléfono'],
+  'Image': ['Immagine', 'Imagen'],
+  'Shape': ['Forma', 'Forma'],
+  'Graphic': ['Grafica', 'Gráfico'],
+  'Lens': ['Lente', 'Lupa'],
+  'Cutout': ['Ritaglio', 'Recorte'],
+  'Add: Text': ['Aggiungi: Testo', 'Agregar: Texto'],
+  'Add: Phone': ['Aggiungi: Telefono', 'Agregar: Teléfono'],
+  'Add: Watch': ['Aggiungi: Watch', 'Agregar: Watch'],
+  'Add: Image': ['Aggiungi: Immagine', 'Agregar: Imagen'],
+  'Add: Shape': ['Aggiungi: Forma', 'Agregar: Forma'],
+  'Add: Graphic': ['Aggiungi: Grafica', 'Agregar: Gráfico'],
+  'Magnifies a detail of a capture': ['Ingrandisce un dettaglio di una cattura', 'Amplía un detalle de una captura'],
+  'A piece of a capture (card, button, row) lifted out and placed on top': [
+    'Un pezzo di una cattura (card, pulsante, riga) staccato e messo sopra',
+    'Una pieza de una captura (tarjeta, botón, fila) separada y puesta encima',
+  ],
+  'Paste (⌘V): into the image under the pointer, at the same position': [
+    'Incolla (⌘V): nell’immagine sotto il puntatore, alla stessa posizione',
+    'Pegar (⌘V): en la imagen bajo el puntero, en la misma posición',
+  ],
+  'Undo (⌘Z)': ['Annulla (⌘Z)', 'Deshacer (⌘Z)'],
+  'Redo (⇧⌘Z)': ['Ripeti (⇧⌘Z)', 'Rehacer (⇧⌘Z)'],
+  'Zoom out': ['Riduci', 'Alejar'],
+  'Fit to window (⌘0)': ['Adatta alla finestra (⌘0)', 'Ajustar a la ventana (⌘0)'],
+  'Zoom in': ['Ingrandisci', 'Acercar'],
+  '{n} issue': ['{n} problema', '{n} problema'],
+  '{n} issues': ['{n} problemi', '{n} problemas'],
+  '{n} warning': ['{n} avviso', '{n} aviso'],
+  '{n} warnings': ['{n} avvisi', '{n} avisos'],
+  'Ready': ['Pronto', 'Listo'],
+  'Checks before export': ['Controlli prima dell’export', 'Comprobaciones antes de exportar'],
+  'Checking…': ['Verifico…', 'Comprobando…'],
+  'Check all languages': ['Verifica tutte le lingue', 'Comprobar todos los idiomas'],
+  'Cut-off text is measured live only for {lang}. “Check all languages” measures it everywhere; export always does.': [
+    'I testi tagliati sono misurati dal vivo solo per {lang}. “Verifica tutte le lingue” li misura ovunque; l’export lo fa sempre.',
+    'El texto cortado se mide en vivo solo para {lang}. «Comprobar todos los idiomas» lo mide en todos; la exportación siempre lo hace.',
+  ],
+  'The app’s screens, one image per language': ['Le schermate dell’app, una immagine per lingua', 'Las pantallas de la app, una imagen por idioma'],
+  'Captures': ['Catture', 'Capturas'],
+  'How they look in the store': ['Come compaiono nello store', 'Cómo se ven en la tienda'],
+  'Preview': ['Anteprima', 'Vista previa'],
+  'Exporting…': ['Esporto…', 'Exportando…'],
+  'Export': ['Esporta', 'Exportar'],
+  'Final export': ['Export finale', 'Exportación final'],
+  'PNGs per language and format + zip. Blocked if there are issues.': [
+    'PNG per lingua e formato + zip. Bloccato se ci sono problemi.',
+    'PNG por idioma y formato + zip. Bloqueada si hay problemas.',
+  ],
+  'Draft': ['Bozza', 'Borrador'],
+  'Exports anyway, showing what’s missing.': ['Esporta comunque, mostrando ciò che manca.', 'Exporta de todos modos, mostrando lo que falta.'],
+  'Open export folder': ['Apri cartella export', 'Abrir carpeta de exportación'],
+
+  // Above the canvas
+  '{lang} · source': ['{lang} · sorgente', '{lang} · origen'],
+  'Moves and sizes change only this language; the others stay as they are. Useful when a translation is longer.': [
+    'Spostamenti e misure cambiano solo questa lingua; le altre restano come sono. Utile quando una traduzione è più lunga.',
+    'Los movimientos y tamaños cambian solo este idioma; los demás quedan igual. Útil cuando una traducción es más larga.',
+  ],
+  'Tweak only {lang}': ['Ritocca solo {lang}', 'Ajustar solo {lang}'],
+  '{n} element tweaked': ['{n} elemento ritoccato', '{n} elemento ajustado'],
+  '{n} elements tweaked': ['{n} elementi ritoccati', '{n} elementos ajustados'],
+  '{n} image · composition {w}×{h}px': ['{n} immagine · composizione {w}×{h}px', '{n} imagen · composición {w}×{h}px'],
+  '{n} images · composition {w}×{h}px': ['{n} immagini · composizione {w}×{h}px', '{n} imágenes · composición {w}×{h}px'],
+
+  // Export dialogs
+  'Checking and exporting all languages…': ['Controllo ed esporto tutte le lingue…', 'Comprobando y exportando todos los idiomas…'],
+  'Exporting the draft…': ['Esporto la bozza…', 'Exportando el borrador…'],
+  'Draft exported': ['Bozza esportata', 'Borrador exportado'],
+  'Final export complete': ['Export finale completato', 'Exportación final completada'],
+  'Final export blocked': ['Export finale bloccato', 'Exportación final bloqueada'],
+  'Export draft anyway': ['Esporta bozza comunque', 'Exportar borrador de todos modos'],
+  'Show in Finder': ['Mostra nel Finder', 'Mostrar en el Finder'],
+  'Close': ['Chiudi', 'Cerrar'],
+
+  // Canvas (Stage.tsx)
+  'Compensated gap: not included in the PNGs': ['Spazio compensato: non finisce nei PNG', 'Espacio compensado: no se incluye en los PNG'],
+  'Drop to replace the capture': ['Rilascia per sostituire la cattura', 'Suelta para reemplazar la captura'],
+  'Drop to replace the background image': ['Rilascia per sostituire l’immagine di sfondo', 'Suelta para reemplazar la imagen de fondo'],
+  'Drop on a phone or lens to replace the capture, anywhere else to add an image': [
+    'Rilascia su un telefono o una lente per sostituire la cattura, altrove per aggiungere un’immagine',
+    'Suelta sobre un teléfono o una lupa para reemplazar la captura, en otro lugar para agregar una imagen',
+  ],
+  'Background': ['Sfondo', 'Fondo'],
+  'Drag to move, use the handles to resize. Other layers stay put.': [
+    'Trascina per spostare, maniglie per ridimensionare. Gli altri livelli restano fermi.',
+    'Arrastra para mover, usa las manijas para cambiar el tamaño. Las demás capas no se mueven.',
+  ],
+  'Exit background mode (Esc)': ['Esci dalla modalità sfondo (Esc)', 'Salir del modo fondo (Esc)'],
+  'Done': ['Fine', 'Listo'],
+  'Rotate (Shift: 15° steps)': ['Ruota (Maiusc: passi di 15°)', 'Girar (Mayús: pasos de 15°)'],
+  'Tilt in 3D (Shift: 5° steps)': ['Inclina in 3D (Maiusc: passi di 5°)', 'Inclinar en 3D (Mayús: pasos de 5°)'],
+} satisfies Entries;

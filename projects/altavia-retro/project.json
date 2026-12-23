@@ -1,0 +1,754 @@
+{
+  "schema": 1,
+  "id": "altavia-retro",
+  "name": "Altavia Retro",
+  "revision": 28,
+  "format": "iphone-6.9",
+  "frames": [
+    {
+      "id": "s1",
+      "name": "Wander"
+    },
+    {
+      "id": "s2",
+      "name": "Numbers"
+    },
+    {
+      "id": "s3",
+      "name": "Choice"
+    },
+    {
+      "id": "s4",
+      "name": "Sunrise"
+    },
+    {
+      "id": "s5",
+      "name": "Go"
+    }
+  ],
+  "cropGap": 52,
+  "sourceLocale": "en-US",
+  "locales": [
+    "en-US",
+    "it"
+  ],
+  "scenes": [
+    "falls",
+    "hut",
+    "lakes",
+    "ridge",
+    "trails"
+  ],
+  "background": {
+    "type": "solid",
+    "color": "#17120F"
+  },
+  "elements": [
+    {
+      "id": "phone_1",
+      "name": "Phone, trail list",
+      "type": "device",
+      "scene": "trails",
+      "bezel": "silver",
+      "shadow": true,
+      "x": 159,
+      "y": 832,
+      "w": 1003,
+      "h": 2096,
+      "rotation": 353,
+      "opacity": 1,
+      "tiltX": 8,
+      "tiltY": 16
+    },
+    {
+      "id": "phone_2",
+      "name": "Phone, ridge",
+      "type": "device",
+      "scene": "ridge",
+      "bezel": "silver",
+      "shadow": true,
+      "x": 1531,
+      "y": 832,
+      "w": 1003,
+      "h": 2096,
+      "rotation": 0,
+      "opacity": 1
+    },
+    {
+      "id": "phone_3a",
+      "name": "Phone, falls",
+      "type": "device",
+      "scene": "falls",
+      "bezel": "silver",
+      "shadow": true,
+      "x": 2843,
+      "y": 760,
+      "w": 726,
+      "h": 1517,
+      "rotation": 353,
+      "opacity": 1
+    },
+    {
+      "id": "phone_3b",
+      "name": "Phone, ridge again",
+      "type": "device",
+      "scene": "ridge",
+      "bezel": "silver",
+      "shadow": true,
+      "x": 3252,
+      "y": 1362,
+      "w": 726,
+      "h": 1517,
+      "rotation": 7,
+      "opacity": 1
+    },
+    {
+      "id": "phone_4",
+      "name": "Phone, hut",
+      "type": "device",
+      "scene": "hut",
+      "bezel": "silver",
+      "shadow": true,
+      "x": 4275,
+      "y": 832,
+      "w": 1003,
+      "h": 2096,
+      "rotation": 5,
+      "opacity": 1,
+      "tiltX": 6,
+      "tiltY": -16
+    },
+    {
+      "id": "phone_5",
+      "name": "Phone, lakes",
+      "type": "device",
+      "scene": "lakes",
+      "bezel": "silver",
+      "shadow": true,
+      "x": 5699,
+      "y": 860,
+      "w": 898,
+      "h": 1877,
+      "rotation": 356,
+      "opacity": 1
+    },
+    {
+      "id": "title_1",
+      "name": "Title 1",
+      "type": "text",
+      "x": 66,
+      "y": 129,
+      "w": 1188,
+      "h": 459,
+      "rotation": 0,
+      "opacity": 1,
+      "fontFamily": "Futura, \"Trebuchet MS\", sans-serif",
+      "fontSize": 224,
+      "fontWeight": 700,
+      "color": "#F8E2B8",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 0.95,
+      "letterSpacing": -6,
+      "autoFit": true,
+      "minFontSize": 130
+    },
+    {
+      "id": "title_2",
+      "name": "Title 2",
+      "type": "text",
+      "x": 1438,
+      "y": 129,
+      "w": 1188,
+      "h": 459,
+      "rotation": 0,
+      "opacity": 1,
+      "fontFamily": "Futura, \"Trebuchet MS\", sans-serif",
+      "fontSize": 224,
+      "fontWeight": 700,
+      "color": "#F8E2B8",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 0.95,
+      "letterSpacing": -6,
+      "autoFit": true,
+      "minFontSize": 130
+    },
+    {
+      "id": "title_3",
+      "name": "Title 3",
+      "type": "text",
+      "x": 2810,
+      "y": 129,
+      "w": 1188,
+      "h": 459,
+      "rotation": 0,
+      "opacity": 1,
+      "fontFamily": "Futura, \"Trebuchet MS\", sans-serif",
+      "fontSize": 224,
+      "fontWeight": 700,
+      "color": "#F8E2B8",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 0.95,
+      "letterSpacing": -6,
+      "autoFit": true,
+      "minFontSize": 130
+    },
+    {
+      "id": "title_4",
+      "name": "Title 4",
+      "type": "text",
+      "x": 4182,
+      "y": 129,
+      "w": 1188,
+      "h": 459,
+      "rotation": 0,
+      "opacity": 1,
+      "fontFamily": "Futura, \"Trebuchet MS\", sans-serif",
+      "fontSize": 224,
+      "fontWeight": 700,
+      "color": "#F8E2B8",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 0.95,
+      "letterSpacing": -6,
+      "autoFit": true,
+      "minFontSize": 130
+    },
+    {
+      "id": "title_5",
+      "name": "Title 5",
+      "type": "text",
+      "x": 5554,
+      "y": 129,
+      "w": 1188,
+      "h": 459,
+      "rotation": 0,
+      "opacity": 1,
+      "fontFamily": "Futura, \"Trebuchet MS\", sans-serif",
+      "fontSize": 224,
+      "fontWeight": 700,
+      "color": "#F8E2B8",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 0.95,
+      "letterSpacing": -6,
+      "autoFit": true,
+      "minFontSize": 130
+    },
+    {
+      "id": "cutout_mnbf9m",
+      "name": "Trail numbers",
+      "type": "cutout",
+      "scene": "ridge",
+      "sx": 0.0255,
+      "sy": 0.43469497907949795,
+      "sw": 0.9491,
+      "sh": 0.12161004184100421,
+      "anchor": "detail.stats",
+      "pad": 0.02,
+      "radius": 60,
+      "dropShadow": {
+        "color": "#00000059",
+        "blur": 94,
+        "y": 47
+      },
+      "x": 1513,
+      "y": 1728,
+      "w": 1040,
+      "h": 289.53,
+      "rotation": 0,
+      "opacity": 1,
+      "strokeColor": "#FFFFFF38",
+      "strokeWidth": 4
+    }
+  ],
+  "texts": {
+    "en-US": {
+      "title_1": "wander\nmore",
+      "title_2": "by the\nnumbers",
+      "title_3": "mellow\nor wild",
+      "title_4": "chase the\nsunrise",
+      "title_5": "far out,\nlet’s go"
+    },
+    "it": {
+      "title_1": "vai più\nlontano",
+      "title_2": "numeri\nalla mano",
+      "title_3": "dolce\no ripida",
+      "title_4": "insegui\nl’alba",
+      "title_5": "zaino\nin spalla"
+    }
+  },
+  "captures": {
+    "en-US": {
+      "falls": {
+        "file": "captures/en-US/falls.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "e7dc4570cfe85784",
+        "updatedAt": "2026-12-23T10:58:56.981Z",
+        "declaredLocale": "en-US",
+        "origin": "folder tmp-retro-dark-ember",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6897,
+            "w": 0.6235,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.8621,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.5742,
+            "h": 0.0425
+          }
+        }
+      },
+      "hut": {
+        "file": "captures/en-US/hut.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "ede0fba4d7e38c52",
+        "updatedAt": "2026-12-23T10:58:56.983Z",
+        "declaredLocale": "en-US",
+        "origin": "folder tmp-retro-dark-ember",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6897,
+            "w": 0.6379,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.9091,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.6462,
+            "h": 0.0425
+          }
+        }
+      },
+      "lakes": {
+        "file": "captures/en-US/lakes.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "31d1f854c43f14ff",
+        "updatedAt": "2026-12-23T10:58:56.984Z",
+        "declaredLocale": "en-US",
+        "origin": "folder tmp-retro-dark-ember",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7127,
+            "w": 0.7129,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.9068,
+            "h": 0.0903
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.7167,
+            "h": 0.0425
+          }
+        }
+      },
+      "ridge": {
+        "file": "captures/en-US/ridge.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "918e1b3351c1e067",
+        "updatedAt": "2026-12-23T10:58:56.986Z",
+        "declaredLocale": "en-US",
+        "origin": "folder tmp-retro-dark-ember",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6897,
+            "w": 0.5598,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.9045,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.7485,
+            "h": 0.0425
+          }
+        }
+      },
+      "trails": {
+        "file": "captures/en-US/trails.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "660a86cae0612381",
+        "updatedAt": "2026-12-23T10:58:56.987Z",
+        "declaredLocale": "en-US",
+        "origin": "folder tmp-retro-dark-ember",
+        "anchors": {
+          "list.subtitle": {
+            "x": 0.0455,
+            "y": 0.1757,
+            "w": 0.6848,
+            "h": 0.0188
+          },
+          "trail.row.lakes": {
+            "x": 0.0455,
+            "y": 0.2113,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.pines": {
+            "x": 0.0455,
+            "y": 0.7315,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.ridge": {
+            "x": 0.0455,
+            "y": 0.4714,
+            "w": 0.9091,
+            "h": 0.2434
+          }
+        }
+      }
+    },
+    "it": {
+      "falls": {
+        "file": "captures/it/falls.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "9fef8f8b7c397636",
+        "updatedAt": "2026-12-23T10:58:56.992Z",
+        "declaredLocale": "it",
+        "origin": "folder tmp-retro-dark-ember",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7326,
+            "w": 0.6197,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4868,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6444,
+            "w": 0.8265,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.6636,
+            "h": 0.0854
+          }
+        }
+      },
+      "hut": {
+        "file": "captures/it/hut.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "c511b89994bfdcb8",
+        "updatedAt": "2026-12-23T10:58:56.993Z",
+        "declaredLocale": "it",
+        "origin": "folder tmp-retro-dark-ember",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6897,
+            "w": 0.6053,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.9091,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.8114,
+            "h": 0.0425
+          }
+        }
+      },
+      "lakes": {
+        "file": "captures/it/lakes.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "ecc808c57c5f660d",
+        "updatedAt": "2026-12-23T10:58:56.994Z",
+        "declaredLocale": "it",
+        "origin": "folder tmp-retro-dark-ember",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7556,
+            "w": 0.7152,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4868,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6444,
+            "w": 0.8886,
+            "h": 0.0903
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.5583,
+            "h": 0.0854
+          }
+        }
+      },
+      "ridge": {
+        "file": "captures/it/ridge.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "a5861ab38ccd35bd",
+        "updatedAt": "2026-12-23T10:58:56.997Z",
+        "declaredLocale": "it",
+        "origin": "folder tmp-retro-dark-ember",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7326,
+            "w": 0.5545,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4868,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6444,
+            "w": 0.8515,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.8417,
+            "h": 0.0854
+          }
+        }
+      },
+      "trails": {
+        "file": "captures/it/trails.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "9ade98f366518aa8",
+        "updatedAt": "2026-12-23T10:58:56.998Z",
+        "declaredLocale": "it",
+        "origin": "folder tmp-retro-dark-ember",
+        "anchors": {
+          "list.subtitle": {
+            "x": 0.0455,
+            "y": 0.1757,
+            "w": 0.6,
+            "h": 0.0188
+          },
+          "trail.row.lakes": {
+            "x": 0.0455,
+            "y": 0.2113,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.pines": {
+            "x": 0.0455,
+            "y": 0.7315,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.ridge": {
+            "x": 0.0455,
+            "y": 0.4714,
+            "w": 0.9091,
+            "h": 0.2434
+          }
+        }
+      }
+    }
+  },
+  "fonts": [],
+  "backgroundImage": {
+    "file": "assets/retro-dd3b5f.png",
+    "width": 6808,
+    "height": 2868,
+    "x": 0,
+    "y": 0,
+    "w": 6808,
+    "h": 2868,
+    "opacity": 1,
+    "repeat": false
+  },
+  "localeLayout": {
+    "it": {
+      "cutout_mnbf9m": {
+        "dy": 86
+      }
+    }
+  }
+}

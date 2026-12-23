@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "slicedbread": {
+      "command": "npm",
+      "args": ["--silent", "--prefix", "studio", "run", "mcp"]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+node_modules/
+studio/dist/
+.DS_Store
+.idea/
+xcuserdata/
+*.xcresult
+demo-ios/build/
+demo-ios/captures/.debug/
+
+# Your own projects stay on your Mac: only the three examples are in the repository.
+/projects/*
+!/projects/altavia-panorama/
+!/projects/altavia-poster/
+!/projects/altavia-retro/
+projects/*/exports/
+projects/*/.thumb.png
+projects/*/.thumb.json

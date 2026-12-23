@@ -1,0 +1,35 @@
+{
+  "name": "slicedbread",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Local App Store screenshot editor for you and your AI agent: browser editor, project service and MCP server",
+  "scripts": {
+    "start": "npm run build && tsx server/index.ts",
+    "serve": "tsx server/index.ts",
+    "dev": "vite",
+    "build": "vite build",
+    "mcp": "tsx mcp/server.ts",
+    "capture": "tsx tools/capture-ios.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "playwright-core": "^1.65.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.15",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}

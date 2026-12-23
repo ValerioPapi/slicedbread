@@ -1,0 +1,107 @@
+{
+  "app": "build/DerivedData/Build/Products/Debug-iphonesimulator/DemoApp.app",
+  "locales": [
+    "en-US",
+    "it",
+    "de-DE",
+    "fr-FR",
+    "es-ES",
+    "ja"
+  ],
+  "format": "iphone-6.9",
+  "launchArguments": [
+    "-uiTesting"
+  ],
+  "scenes": [
+    {
+      "name": "trails",
+      "steps": [
+        {
+          "wait": "trail.row.lakes"
+        }
+      ]
+    },
+    {
+      "name": "lakes",
+      "steps": [
+        {
+          "scrollTo": "trail.row.lakes"
+        },
+        {
+          "tap": "trail.row.lakes"
+        },
+        {
+          "wait": "detail.title"
+        }
+      ]
+    },
+    {
+      "name": "ridge",
+      "steps": [
+        {
+          "back": true
+        },
+        {
+          "scrollTo": "trail.row.ridge"
+        },
+        {
+          "tap": "trail.row.ridge"
+        },
+        {
+          "wait": "detail.title"
+        }
+      ]
+    },
+    {
+      "name": "pines",
+      "steps": [
+        {
+          "back": true
+        },
+        {
+          "scrollTo": "trail.row.pines"
+        },
+        {
+          "tap": "trail.row.pines"
+        },
+        {
+          "wait": "detail.title"
+        }
+      ]
+    },
+    {
+      "name": "hut",
+      "steps": [
+        {
+          "back": true
+        },
+        {
+          "scrollTo": "trail.row.hut"
+        },
+        {
+          "tap": "trail.row.hut"
+        },
+        {
+          "wait": "detail.title"
+        }
+      ]
+    },
+    {
+      "name": "falls",
+      "steps": [
+        {
+          "back": true
+        },
+        {
+          "scrollTo": "trail.row.falls"
+        },
+        {
+          "tap": "trail.row.falls"
+        },
+        {
+          "wait": "detail.title"
+        }
+      ]
+    }
+  ]
+}

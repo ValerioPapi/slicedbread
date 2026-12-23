@@ -1,0 +1,1493 @@
+{
+  "schema": 1,
+  "id": "altavia-panorama",
+  "name": "Altavia Panorama",
+  "revision": 84,
+  "format": "iphone-6.9",
+  "frames": [
+    {
+      "id": "s1",
+      "name": "Dawn"
+    },
+    {
+      "id": "s2",
+      "name": "Morning"
+    },
+    {
+      "id": "s3",
+      "name": "Noon"
+    },
+    {
+      "id": "s4",
+      "name": "Sunset"
+    },
+    {
+      "id": "s5",
+      "name": "Night"
+    }
+  ],
+  "cropGap": 52,
+  "sourceLocale": "en-US",
+  "locales": [
+    "en-US",
+    "it",
+    "de-DE",
+    "fr-FR",
+    "es-ES",
+    "ja"
+  ],
+  "scenes": [
+    "hut",
+    "lakes",
+    "ridge",
+    "trails"
+  ],
+  "background": {
+    "type": "solid",
+    "color": "#A5DAF0"
+  },
+  "elements": [
+    {
+      "id": "title_1",
+      "name": "Title 1",
+      "type": "text",
+      "x": 66,
+      "y": 143,
+      "w": 1188,
+      "h": 359,
+      "rotation": 0,
+      "opacity": 1,
+      "fontFamily": "\"Avenir Next\", Avenir, sans-serif",
+      "fontSize": 148,
+      "fontWeight": 800,
+      "color": "#3E1F2B",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 1.04,
+      "letterSpacing": -3,
+      "autoFit": true,
+      "minFontSize": 110
+    },
+    {
+      "id": "title_2",
+      "name": "Title 2",
+      "type": "text",
+      "x": 1438,
+      "y": 143,
+      "w": 1188,
+      "h": 359,
+      "rotation": 0,
+      "opacity": 1,
+      "fontFamily": "\"Avenir Next\", Avenir, sans-serif",
+      "fontSize": 148,
+      "fontWeight": 800,
+      "color": "#123F38",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 1.04,
+      "letterSpacing": -3,
+      "autoFit": true,
+      "minFontSize": 110
+    },
+    {
+      "id": "title_3",
+      "name": "Title 3",
+      "type": "text",
+      "x": 2810,
+      "y": 143,
+      "w": 1188,
+      "h": 359,
+      "rotation": 0,
+      "opacity": 1,
+      "fontFamily": "\"Avenir Next\", Avenir, sans-serif",
+      "fontSize": 148,
+      "fontWeight": 800,
+      "color": "#12344A",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 1.04,
+      "letterSpacing": -3,
+      "autoFit": true,
+      "minFontSize": 110
+    },
+    {
+      "id": "title_4",
+      "name": "Title 4",
+      "type": "text",
+      "x": 4182,
+      "y": 143,
+      "w": 1188,
+      "h": 359,
+      "rotation": 0,
+      "opacity": 1,
+      "fontFamily": "\"Avenir Next\", Avenir, sans-serif",
+      "fontSize": 148,
+      "fontWeight": 800,
+      "color": "#3D1028",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 1.04,
+      "letterSpacing": -3,
+      "autoFit": true,
+      "minFontSize": 110
+    },
+    {
+      "id": "title_5",
+      "name": "Title 5",
+      "type": "text",
+      "x": 5554,
+      "y": 143,
+      "w": 1188,
+      "h": 359,
+      "rotation": 0,
+      "opacity": 1,
+      "fontFamily": "\"Avenir Next\", Avenir, sans-serif",
+      "fontSize": 148,
+      "fontWeight": 800,
+      "color": "#ffffff",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 1.04,
+      "letterSpacing": -3,
+      "autoFit": true,
+      "minFontSize": 110
+    },
+    {
+      "id": "phone_1",
+      "name": "Phone, trail list",
+      "type": "device",
+      "scene": "trails",
+      "bezel": "black",
+      "shadow": true,
+      "x": 93,
+      "y": 588,
+      "w": 1135,
+      "h": 2372,
+      "rotation": 0,
+      "opacity": 1
+    },
+    {
+      "id": "phone_2",
+      "name": "Phone, lakes",
+      "type": "device",
+      "scene": "lakes",
+      "bezel": "black",
+      "shadow": true,
+      "x": 1465,
+      "y": 588,
+      "w": 1135,
+      "h": 2372,
+      "rotation": 0,
+      "opacity": 1
+    },
+    {
+      "id": "card_hard",
+      "name": "Hard trail",
+      "type": "cutout",
+      "scene": "trails",
+      "sx": 0.0455,
+      "sy": 0.4714,
+      "sw": 0.9091,
+      "sh": 0.2434,
+      "x": 2935,
+      "y": 608,
+      "w": 1043,
+      "h": 606.73,
+      "rotation": 3,
+      "opacity": 1,
+      "radius": 57,
+      "dropShadow": {
+        "color": "#00000040",
+        "blur": 66,
+        "y": 33
+      },
+      "anchor": "trail.row.ridge"
+    },
+    {
+      "id": "card_moderate",
+      "name": "Moderate trail",
+      "type": "cutout",
+      "scene": "trails",
+      "sx": 0.0455,
+      "sy": 0.7315,
+      "sw": 0.9091,
+      "sh": 0.2434,
+      "x": 2830,
+      "y": 1233,
+      "w": 1043,
+      "h": 606.73,
+      "rotation": 357,
+      "opacity": 1,
+      "radius": 57,
+      "dropShadow": {
+        "color": "#00000040",
+        "blur": 66,
+        "y": 33
+      },
+      "anchor": "trail.row.pines"
+    },
+    {
+      "id": "card_easy",
+      "name": "Easy trail",
+      "type": "cutout",
+      "scene": "trails",
+      "sx": 0.0455,
+      "sy": 0.2113,
+      "sw": 0.9091,
+      "sh": 0.2434,
+      "x": 2922,
+      "y": 1858,
+      "w": 1043,
+      "h": 606.73,
+      "rotation": 2,
+      "opacity": 1,
+      "radius": 57,
+      "dropShadow": {
+        "color": "#00000040",
+        "blur": 66,
+        "y": 33
+      },
+      "anchor": "trail.row.lakes"
+    },
+    {
+      "id": "phone_4",
+      "name": "Phone, hut",
+      "type": "device",
+      "scene": "hut",
+      "bezel": "black",
+      "shadow": true,
+      "x": 4209,
+      "y": 588,
+      "w": 1135,
+      "h": 2372,
+      "rotation": 0,
+      "opacity": 1
+    },
+    {
+      "id": "phone_5",
+      "name": "Phone, ridge",
+      "type": "device",
+      "scene": "ridge",
+      "bezel": "black",
+      "shadow": true,
+      "x": 5581,
+      "y": 588,
+      "w": 1135,
+      "h": 2372,
+      "rotation": 0,
+      "opacity": 1
+    },
+    {
+      "id": "cutout_d78nnf",
+      "name": "Trail numbers",
+      "type": "cutout",
+      "scene": "lakes",
+      "sx": 0.0255,
+      "sy": 0.43469497907949795,
+      "sw": 0.9491,
+      "sh": 0.12161004184100421,
+      "anchor": "detail.stats",
+      "pad": 0.02,
+      "radius": 65,
+      "dropShadow": {
+        "color": "#00000059",
+        "blur": 101,
+        "y": 51
+      },
+      "x": 1469,
+      "y": 1609,
+      "w": 1127,
+      "h": 313.75,
+      "rotation": 0,
+      "opacity": 1
+    },
+    {
+      "id": "cutout_5wg1kt",
+      "name": "Highlights",
+      "type": "cutout",
+      "scene": "hut",
+      "sx": 0.005499999999999998,
+      "sy": 0.6712899581589958,
+      "sw": 0.7179000000000001,
+      "sh": 0.1668200836820083,
+      "anchor": "detail.highlights",
+      "pad": 0.04,
+      "radius": 68,
+      "dropShadow": {
+        "color": "#00000059",
+        "blur": 81,
+        "y": 40
+      },
+      "x": 4295,
+      "y": 2141,
+      "w": 896,
+      "h": 452.37,
+      "rotation": 357,
+      "opacity": 1
+    },
+    {
+      "id": "image_p7h4u7",
+      "name": "Forest in front",
+      "type": "image",
+      "file": "assets/forest-630eab.png",
+      "fit": "contain",
+      "radius": 0,
+      "x": 0,
+      "y": 0,
+      "w": 6808,
+      "h": 2868,
+      "rotation": 0,
+      "opacity": 1
+    }
+  ],
+  "texts": {
+    "en-US": {
+      "title_1": "Five hikes,\nhand-picked",
+      "title_2": "Know the climb\nbefore you go",
+      "title_3": "Easy stroll\nor wild ridge",
+      "title_4": "Don’t miss\nthe best bits",
+      "title_5": "Pick tonight,\nwalk tomorrow"
+    },
+    "it": {
+      "title_1": "Cinque escursioni\nscelte per te",
+      "title_2": "Conosci la salita\nprima di partire",
+      "title_3": "Una passeggiata\no una cresta",
+      "title_4": "Non perderti\nil meglio",
+      "title_5": "Scegli stasera,\ncammina domani"
+    },
+    "de-DE": {
+      "title_1": "Fünf Touren,\nhandverlesen",
+      "title_2": "Wissen, was\ndich erwartet",
+      "title_3": "Gemütlich\noder wild",
+      "title_4": "Das Beste\nnicht verpassen",
+      "title_5": "Heute wählen,\nmorgen wandern"
+    },
+    "fr-FR": {
+      "title_1": "Cinq randos\nbien choisies",
+      "title_2": "Tout savoir\navant de partir",
+      "title_3": "Balade douce\nou crête",
+      "title_4": "Ne ratez pas\nle meilleur",
+      "title_5": "Choisir ce soir,\nmarcher demain"
+    },
+    "es-ES": {
+      "title_1": "Cinco rutas\nescogidas",
+      "title_2": "Conoce la ruta\nantes de salir",
+      "title_3": "Paseo suave\no cresta",
+      "title_4": "No te pierdas\nlo mejor",
+      "title_5": "Elige hoy,\ncamina mañana"
+    },
+    "ja": {
+      "title_1": "厳選された\n5つのコース",
+      "title_2": "出発前に\nコースを知る",
+      "title_3": "さんぽ道も\n稜線歩きも",
+      "title_4": "見どころを\n逃さない",
+      "title_5": "今夜選んで\n明日歩く"
+    }
+  },
+  "captures": {
+    "en-US": {
+      "hut": {
+        "file": "captures/en-US/hut.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "dbee6f8ec63ee1c8",
+        "updatedAt": "2026-12-23T11:05:42.006Z",
+        "declaredLocale": "en-US",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6897,
+            "w": 0.6379,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.9091,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.6462,
+            "h": 0.0425
+          }
+        }
+      },
+      "lakes": {
+        "file": "captures/en-US/lakes.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "4970e8f49d78ab62",
+        "updatedAt": "2026-12-23T11:05:42.008Z",
+        "declaredLocale": "en-US",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7127,
+            "w": 0.7129,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.9068,
+            "h": 0.0903
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.7167,
+            "h": 0.0425
+          }
+        }
+      },
+      "ridge": {
+        "file": "captures/en-US/ridge.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "d320ae90fb15b334",
+        "updatedAt": "2026-12-23T11:05:42.010Z",
+        "declaredLocale": "en-US",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6897,
+            "w": 0.5598,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.9045,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.7485,
+            "h": 0.0425
+          }
+        }
+      },
+      "trails": {
+        "file": "captures/en-US/trails.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "e9ba878600f54f64",
+        "updatedAt": "2026-12-23T11:05:42.011Z",
+        "declaredLocale": "en-US",
+        "origin": "folder six-caps",
+        "anchors": {
+          "list.subtitle": {
+            "x": 0.0455,
+            "y": 0.1757,
+            "w": 0.6848,
+            "h": 0.0188
+          },
+          "trail.row.lakes": {
+            "x": 0.0455,
+            "y": 0.2113,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.pines": {
+            "x": 0.0455,
+            "y": 0.7315,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.ridge": {
+            "x": 0.0455,
+            "y": 0.4714,
+            "w": 0.9091,
+            "h": 0.2434
+          }
+        }
+      }
+    },
+    "it": {
+      "hut": {
+        "file": "captures/it/hut.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "eb7d0081ea1d5a32",
+        "updatedAt": "2026-12-23T11:05:42.034Z",
+        "declaredLocale": "it",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6897,
+            "w": 0.6053,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.9091,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.8114,
+            "h": 0.0425
+          }
+        }
+      },
+      "lakes": {
+        "file": "captures/it/lakes.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "705c4582fb25f611",
+        "updatedAt": "2026-12-23T11:05:42.036Z",
+        "declaredLocale": "it",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7556,
+            "w": 0.7152,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4868,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6444,
+            "w": 0.8886,
+            "h": 0.0903
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.5583,
+            "h": 0.0854
+          }
+        }
+      },
+      "ridge": {
+        "file": "captures/it/ridge.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "d06d98689e1c1255",
+        "updatedAt": "2026-12-23T11:05:42.037Z",
+        "declaredLocale": "it",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7326,
+            "w": 0.5545,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4868,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6444,
+            "w": 0.8515,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.8417,
+            "h": 0.0854
+          }
+        }
+      },
+      "trails": {
+        "file": "captures/it/trails.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "be3d800b54fed162",
+        "updatedAt": "2026-12-23T11:05:42.038Z",
+        "declaredLocale": "it",
+        "origin": "folder six-caps",
+        "anchors": {
+          "list.subtitle": {
+            "x": 0.0455,
+            "y": 0.1757,
+            "w": 0.6,
+            "h": 0.0188
+          },
+          "trail.row.lakes": {
+            "x": 0.0455,
+            "y": 0.2113,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.pines": {
+            "x": 0.0455,
+            "y": 0.7315,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.ridge": {
+            "x": 0.0455,
+            "y": 0.4714,
+            "w": 0.9091,
+            "h": 0.2434
+          }
+        }
+      }
+    },
+    "de-DE": {
+      "hut": {
+        "file": "captures/de-DE/hut.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "e340be10d06613c3",
+        "updatedAt": "2026-12-23T11:05:41.993Z",
+        "declaredLocale": "de-DE",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6897,
+            "w": 0.697,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.9091,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.8864,
+            "h": 0.0425
+          }
+        }
+      },
+      "lakes": {
+        "file": "captures/de-DE/lakes.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "801c884126a533ad",
+        "updatedAt": "2026-12-23T11:05:41.995Z",
+        "declaredLocale": "de-DE",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7127,
+            "w": 0.6621,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.9061,
+            "h": 0.0903
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.7659,
+            "h": 0.0425
+          }
+        }
+      },
+      "ridge": {
+        "file": "captures/de-DE/ridge.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "51d6d8aaf2650fa6",
+        "updatedAt": "2026-12-23T11:05:41.996Z",
+        "declaredLocale": "de-DE",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7326,
+            "w": 0.5576,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4868,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6444,
+            "w": 0.8947,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.5621,
+            "h": 0.0854
+          }
+        }
+      },
+      "trails": {
+        "file": "captures/de-DE/trails.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "fcf66b60ed7f167a",
+        "updatedAt": "2026-12-23T11:05:42.000Z",
+        "declaredLocale": "de-DE",
+        "origin": "folder six-caps",
+        "anchors": {
+          "list.subtitle": {
+            "x": 0.0455,
+            "y": 0.1757,
+            "w": 0.7485,
+            "h": 0.0188
+          },
+          "trail.row.lakes": {
+            "x": 0.0455,
+            "y": 0.2113,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.pines": {
+            "x": 0.0455,
+            "y": 0.7315,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.ridge": {
+            "x": 0.0455,
+            "y": 0.4714,
+            "w": 0.9091,
+            "h": 0.2434
+          }
+        }
+      }
+    },
+    "fr-FR": {
+      "hut": {
+        "file": "captures/fr-FR/hut.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "a39d759991cc6bee",
+        "updatedAt": "2026-12-23T11:05:42.025Z",
+        "declaredLocale": "fr-FR",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6897,
+            "w": 0.5894,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.8788,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.8886,
+            "h": 0.0425
+          }
+        }
+      },
+      "lakes": {
+        "file": "captures/fr-FR/lakes.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "d201de6be7d01cc3",
+        "updatedAt": "2026-12-23T11:05:42.027Z",
+        "declaredLocale": "fr-FR",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7556,
+            "w": 0.6561,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4868,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6444,
+            "w": 0.9038,
+            "h": 0.0903
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.55,
+            "h": 0.0854
+          }
+        }
+      },
+      "ridge": {
+        "file": "captures/fr-FR/ridge.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "0ff265497e3992b8",
+        "updatedAt": "2026-12-23T11:05:42.028Z",
+        "declaredLocale": "fr-FR",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7326,
+            "w": 0.5848,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4868,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6444,
+            "w": 0.9091,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.7712,
+            "h": 0.0854
+          }
+        }
+      },
+      "trails": {
+        "file": "captures/fr-FR/trails.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "9234f22992d38a0f",
+        "updatedAt": "2026-12-23T11:05:42.029Z",
+        "declaredLocale": "fr-FR",
+        "origin": "folder six-caps",
+        "anchors": {
+          "list.subtitle": {
+            "x": 0.0455,
+            "y": 0.1757,
+            "w": 0.7045,
+            "h": 0.0188
+          },
+          "trail.row.lakes": {
+            "x": 0.0455,
+            "y": 0.2113,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.pines": {
+            "x": 0.0455,
+            "y": 0.7315,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.ridge": {
+            "x": 0.0455,
+            "y": 0.4714,
+            "w": 0.9091,
+            "h": 0.2434
+          }
+        }
+      }
+    },
+    "es-ES": {
+      "hut": {
+        "file": "captures/es-ES/hut.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "9fef2b66827ccfad",
+        "updatedAt": "2026-12-23T11:05:42.016Z",
+        "declaredLocale": "es-ES",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6897,
+            "w": 0.653,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.9045,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.8621,
+            "h": 0.0425
+          }
+        }
+      },
+      "lakes": {
+        "file": "captures/es-ES/lakes.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "c91b794eeaaed645",
+        "updatedAt": "2026-12-23T11:05:42.018Z",
+        "declaredLocale": "es-ES",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7556,
+            "w": 0.7629,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4868,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6444,
+            "w": 0.8189,
+            "h": 0.0903
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.6129,
+            "h": 0.0854
+          }
+        }
+      },
+      "ridge": {
+        "file": "captures/es-ES/ridge.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "e0b1b17d6dc22386",
+        "updatedAt": "2026-12-23T11:05:42.019Z",
+        "declaredLocale": "es-ES",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.7326,
+            "w": 0.4894,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4868,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6444,
+            "w": 0.7826,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.7576,
+            "h": 0.0854
+          }
+        }
+      },
+      "trails": {
+        "file": "captures/es-ES/trails.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "b3a7f66ac8bf07c9",
+        "updatedAt": "2026-12-23T11:05:42.021Z",
+        "declaredLocale": "es-ES",
+        "origin": "folder six-caps",
+        "anchors": {
+          "list.subtitle": {
+            "x": 0.0455,
+            "y": 0.1757,
+            "w": 0.6106,
+            "h": 0.0188
+          },
+          "trail.row.lakes": {
+            "x": 0.0455,
+            "y": 0.2113,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.pines": {
+            "x": 0.0455,
+            "y": 0.7315,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.ridge": {
+            "x": 0.0455,
+            "y": 0.4714,
+            "w": 0.9091,
+            "h": 0.2434
+          }
+        }
+      }
+    },
+    "ja": {
+      "hut": {
+        "file": "captures/ja/hut.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "c84869aa01c00375",
+        "updatedAt": "2026-12-23T11:05:42.043Z",
+        "declaredLocale": "ja",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6667,
+            "w": 0.4311,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.8705,
+            "h": 0.0443
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.5788,
+            "h": 0.0425
+          }
+        }
+      },
+      "lakes": {
+        "file": "captures/ja/lakes.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "ed5bd3e7912eb4a9",
+        "updatedAt": "2026-12-23T11:05:42.045Z",
+        "declaredLocale": "ja",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6897,
+            "w": 0.6114,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.8659,
+            "h": 0.0673
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.6508,
+            "h": 0.0425
+          }
+        }
+      },
+      "ridge": {
+        "file": "captures/ja/ridge.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "0b0fca5f715d8157",
+        "updatedAt": "2026-12-23T11:05:42.046Z",
+        "declaredLocale": "ja",
+        "origin": "folder six-caps",
+        "anchors": {
+          "BackButton": {
+            "x": 0.0455,
+            "y": 0.0649,
+            "w": 0.1,
+            "h": 0.046
+          },
+          "detail.highlights": {
+            "x": 0.0455,
+            "y": 0.6667,
+            "w": 0.503,
+            "h": 0.13
+          },
+          "detail.start": {
+            "x": 0,
+            "y": 0.8909,
+            "w": 1,
+            "h": 0.1091
+          },
+          "detail.stats": {
+            "x": 0.0455,
+            "y": 0.4439,
+            "w": 0.9091,
+            "h": 0.1032
+          },
+          "detail.summary": {
+            "x": 0.0455,
+            "y": 0.6015,
+            "w": 0.8689,
+            "h": 0.0443
+          },
+          "detail.title": {
+            "x": 0.0455,
+            "y": 0.3515,
+            "w": 0.5788,
+            "h": 0.0425
+          }
+        }
+      },
+      "trails": {
+        "file": "captures/ja/trails.png",
+        "width": 1320,
+        "height": 2868,
+        "sha": "6e0ef7051993d1b2",
+        "updatedAt": "2026-12-23T11:05:42.047Z",
+        "declaredLocale": "ja",
+        "origin": "folder six-caps",
+        "anchors": {
+          "list.subtitle": {
+            "x": 0.0455,
+            "y": 0.1757,
+            "w": 0.5076,
+            "h": 0.0188
+          },
+          "trail.row.lakes": {
+            "x": 0.0455,
+            "y": 0.2113,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.pines": {
+            "x": 0.0455,
+            "y": 0.7315,
+            "w": 0.9091,
+            "h": 0.2434
+          },
+          "trail.row.ridge": {
+            "x": 0.0455,
+            "y": 0.4714,
+            "w": 0.9091,
+            "h": 0.2434
+          }
+        }
+      }
+    }
+  },
+  "fonts": [],
+  "backgroundImage": {
+    "file": "assets/panorama-a884a2.png",
+    "width": 6808,
+    "height": 2868,
+    "x": 0,
+    "y": 0,
+    "w": 6808,
+    "h": 2868,
+    "opacity": 1,
+    "repeat": false
+  },
+  "localeLayout": {
+    "it": {
+      "cutout_d78nnf": {
+        "dy": 98
+      }
+    },
+    "fr-FR": {
+      "cutout_d78nnf": {
+        "dy": 98
+      }
+    },
+    "es-ES": {
+      "cutout_d78nnf": {
+        "dy": 98
+      }
+    },
+    "ja": {
+      "cutout_5wg1kt": {
+        "dy": -3.48,
+        "dx": -127.5,
+        "w": 641
+      }
+    }
+  }
+}
